@@ -209,12 +209,38 @@ main > .section:last-child {
 }
 .links-row a:hover img { transform: rotate(-4deg) scale(1.08); }
 
-.supervisors {
-  margin-bottom: 1rem;
+/* shown in place of an icon whose PNG didn't load, so the link never disappears */
+.icon-fallback {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border: 2px solid var(--dark);
+  background: var(--yellow);
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .bio {
   font-size: 0.98rem;
+}
+.bio p { margin-bottom: 1rem; }
+
+/* bulleted lists (methods, teaching) */
+.item-list {
+  padding-left: 1.3rem;
+  margin-bottom: 1rem;
+}
+.item-list li { margin-bottom: 0.3rem; }
+
+/* "Current", "Past", "University of Toronto", ... */
+.subsection-heading {
+  display: table;            /* own line, but the underline only as wide as the text */
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 1.8rem 0 0.9rem;
+  border-bottom: 3px solid var(--accent);
 }
 
 /* ── PROJECT CARDS (kept for research/art content) ── */
@@ -242,6 +268,20 @@ main > .section:last-child {
 .project-card p {
   font-size: 0.93rem;
   color: var(--ink);
+}
+.project-card { scroll-margin-top: calc(var(--nav-h) + 1rem); }   /* bio links land below the sticky nav */
+.project-meta {
+  margin: 0;
+  line-height: 1.5;
+}
+.meta-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-right: 0.35rem;
 }
 
 .placeholder-note {

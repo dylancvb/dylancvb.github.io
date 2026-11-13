@@ -43,23 +43,43 @@
         <div class="links-row">
           <!-- PLACEHOLDER: scholar image path + profile URL -->
           <a class="scholar-link" href="https://scholar.google.com/citations?user=AG8wmeoAAAAJ&hl=en" target="_blank">
-            <img src="assets/scholar.png" alt="Google Scholar">
+            <img src="assets/scholar.png" alt="Google Scholar" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'icon-fallback', textContent: this.alt}))">
           </a>
           <a class="email-link" href="mailto:dylan.vanbramer@mail.utoronto.ca">
-            <img src="assets/email.png" alt="Email">
+            <img src="assets/email.png" alt="Email" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'icon-fallback', textContent: this.alt}))">
+          </a>
+          <a class="github-link" href="https://github.com/dylancvb" target="_blank">
+            <img src="assets/github.png" alt="GitHub" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'icon-fallback', textContent: this.alt}))">
+          </a>
+          <a class="cv-link" href="assets/VanBramer_CV_FA26.pdf" target="_blank">
+            <img src="assets/cv.png" alt="CV" onerror="this.replaceWith(Object.assign(document.createElement('span'), {className: 'icon-fallback', textContent: this.alt}))">
           </a>
         </div>
 
-        <p class="supervisors">
-          Advised by
-          <a href="https://www.environment.utoronto.ca/people/directories/all-faculty/steve-easterbrook" target="_blank">Steve Easterbrook</a>
-          and
-          <a href="https://robertsoden.io/" target="_blank">Robert Soden</a>.
-        </p>
+        <div class="bio">
+          <p>
+            I am a PhD student at the University of Toronto, advised by
+            <a href="https://www.environment.utoronto.ca/people/directories/all-faculty/steve-easterbrook" target="_blank">Steve Easterbrook</a>
+            and
+            <a href="https://robertsoden.io/" target="_blank">Robert Soden</a>.
+            I graduated from Cornell University with a Bachelor of Arts in Computer Science in May 2025.
+          </p>
 
-        <p class="bio">
-          I am a PhD student at the University of Toronto. I graduated from Cornell University with a Bachelor of Arts in Computer Science in May 2025.
-        </p>
+          <p>
+            I am interested in exploring data provenance and transparency in spatial data. Before something goes into an algorithm or is used to train a machine learning model, how does it get there? Who is involved? How are biases, norms, and assumptions of scientific or administrative procedures apparent in data? How do decisions, like those about spatial or temporal aggregation, impact outcomes?
+          </p>
+
+          <p>
+            Drawing from literature from HCI and STS on the sociotechnical nature of data, and machine learning transparency research from the FAccT community, I explore data science workflows using spatial data. Spatial data is relevant across domains, from environmental science and conservation to urban planning and public health. Currently, my focus is on developing frameworks that allow for these considerations to be integrated into existing data workflows for practitioners like conservation scientists (see <a href="#maup">MAUP Robustness</a>); as well as exploring uncertainty in machine learning and data science through a critical technical practice (see <a href="#flood-histories">Uncertainty in Flood Histories</a>).
+          </p>
+
+          <p>My methods include:</p>
+          <ul class="item-list">
+            <li>Geospatial data science and machine learning</li>
+            <li>Semi-structured interviews and reflexive thematic analysis</li>
+            <li>Research Through Design (RtD)</li>
+          </ul>
+        </div>
 
       </div>
     </section>
@@ -74,6 +94,48 @@
           <img src="assets/research_header.png" alt="Research"> <!-- PLACEHOLDER -->
         </h2>
         <p style="color: blue; background-color: pink;">Intersection of geospatial machine learning, AI ethics, human-computer interaction, and climate change.</p>
+
+        <h3 class="subsection-heading">Current</h3>
+        <div class="project-list">
+          <article class="project-card" id="maup">
+            <h4>Modifiable Areal Unit Problem (MAUP) Robustness In Spatial Machine Learning</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Toronto Climate Observatory</p>
+            <p class="project-meta"><span class="meta-label">Advisors</span> Steve Easterbrook and Meredith Franklin</p>
+          </article>
+
+          <article class="project-card" id="flood-histories">
+            <h4>Exploring Uncertainty in Flood Histories With Multimodal Data</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Toronto Climate Observatory</p>
+            <p class="project-meta"><span class="meta-label">Advisors</span> Robert Soden</p>
+          </article>
+
+          <article class="project-card">
+            <h4>Exploring the Dynamics of Evaluating LLM-Enabled Tools Built by Environmental Nonprofits</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Toronto Climate Observatory</p>
+            <p class="project-meta"><span class="meta-label">Collaborators/Advisors</span> Su Lin Blodgett, Robert Soden</p>
+          </article>
+        </div>
+
+        <h3 class="subsection-heading">Past</h3>
+        <div class="project-list">
+          <article class="project-card">
+            <h4>Explainable ML for Avian Communities and Climate Data</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Cornell Lab of Ornithology</p>
+            <p class="project-meta"><span class="meta-label">Advisors</span> Courtney Davis and Daniel Fink</p>
+          </article>
+
+          <article class="project-card">
+            <h4>Interventions for Sustainable Computing at University Campuses</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Cornell Ann S. Bowers College of Computing and Information Sciences</p>
+            <p class="project-meta"><span class="meta-label">Advisors</span> Steve Jackson</p>
+          </article>
+
+          <article class="project-card">
+            <h4>Forest Neighborhood Interactions with Graph Neural Networks</h4>
+            <p class="project-meta"><span class="meta-label">@</span> Cornell Department of Ecology and Evolutionary Biology</p>
+            <p class="project-meta"><span class="meta-label">Advisors</span> Xiangtao Xu, Carla Gomes</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -85,7 +147,23 @@
         <h2 class="section-title">
           <img src="assets/teaching_header.png" alt="Teaching"> <!-- PLACEHOLDER -->
         </h2>
-        <p class="placeholder-note">teaching content</p>
+        <h3 class="subsection-heading">University of Toronto</h3>
+        <ul class="item-list">
+          <li>Teaching Assistant for CSC 108: Introduction to Computer Programming</li>
+          <li>Teaching Assistant for CSC 148: Introduction to Computer Science</li>
+        </ul>
+
+        <h3 class="subsection-heading">Cornell University</h3>
+        <ul class="item-list">
+          <li>Course Development and Teaching Assistant for CS 4782: Introduction to Deep Learning</li>
+        </ul>
+
+        <h3 class="subsection-heading">Volunteering &amp; Mentorship</h3>
+        <ul class="item-list">
+          <li>Mentoring for Toronto Science Fair</li>
+          <li>Volunteering with Her Code Camp @ Pathways to Education Regent Park as a teaching assistant for high school programming course</li>
+          <li>Volunteering with Ithaca Math Circle to lead after-school math activities</li>
+        </ul>
       </div>
     </section>
 
@@ -97,7 +175,7 @@
         <h2 class="section-title">
           <img src="assets/art_header.png" alt="Art"> <!-- PLACEHOLDER -->
         </h2>
-        <p class="placeholder-note">art content</p>
+        <p> Info here coming soon! Some of my projects are data-driven, like tattoo designs I’ve developed for both myself and my brother. Others are doodles, and others are hands-on crafts! It’s been a goal of mine to develop a portfolio for a while now :- )  </p>
       </div>
     </section>
 
@@ -109,7 +187,11 @@
         <h2 class="section-title">
           <img src="assets/other_header.png" alt="Other"> <!-- PLACEHOLDER -->
         </h2>
-        <p class="placeholder-note">other content</p>
+        <p>I really enjoy spending time outdoors: running, walking, admiring squirrels and trees… I taught rock climbing and led backpacking trips for a while, too! I also spend a lot of time cooking with friends, and I broke the record for the fastest time to make a peanut butter and jelly sandwich. It took me 4.82 seconds! Technically the record’s been broken, but I think that my effort remains impressive. </p>
+     
+
+        
+        <p> Enjoy this section to draw something fun on this graph paper!</p>
       </div>
     </section>
 
@@ -290,22 +372,26 @@
         });
       }
 
-      window.addEventListener('scroll', () => {
-        if (!ticking) { ticking = true; requestAnimationFrame(updateSection); }
-      }, { passive: true });
-      window.addEventListener('resize', updateSection);
-      updateSection();
-
-      // 2. dividers + section headers animate in the first time they're on screen
-      const revealObserver = new IntersectionObserver((entries, obs) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add('is-visible');
-          obs.unobserve(entry.target);
+      // 2. dividers + section headers animate in once they reach the lower part of the screen.
+      //    Anything above that line counts too, so fast scrolls / nav jumps can't skip one.
+      function revealCheck() {
+        const line = window.innerHeight * 0.85;
+        document.querySelectorAll('.divider:not(.is-visible), .section-title:not(.is-visible)').forEach((el) => {
+          if (el.getBoundingClientRect().top < line) el.classList.add('is-visible');
         });
-      }, { threshold: 0.3 });
+      }
 
-      document.querySelectorAll('.divider, .section-title').forEach((el) => revealObserver.observe(el));
+      function onScroll() {
+        ticking = false;
+        updateSection();
+        revealCheck();
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+      }, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
     })();
   </script>
 
