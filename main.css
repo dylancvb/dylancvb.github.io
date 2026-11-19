@@ -176,6 +176,22 @@ main > .section:last-child {
   filter: drop-shadow(5px 5px 0 var(--pink));   /* pink accent that follows the drawn lines */
 }
 
+/* small credit line under the framed headshot */
+.headshot-figure {
+  flex-shrink: 0;            /* the figure is now the flex item, so it takes over this job from .headshot-wrap */
+}
+.headshot-caption {
+  margin-top: -0.2rem;       /* tuck it up just under the frame's bottom edge */
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.headshot-caption a {
+  color: inherit;            /* grey like the rest of the caption, still underlined */
+}
+
 .name-logo {
   flex: 1;
   min-width: 0;
