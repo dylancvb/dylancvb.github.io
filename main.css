@@ -259,6 +259,12 @@ main > .section:last-child {
   border-bottom: 3px solid var(--accent);
 }
 
+.subsection-heading--big {
+  font-size: 1.35rem;
+  border-bottom-width: 4px;
+  margin-top: 2.4rem;
+}
+
 /* ── PROJECT CARDS (kept for research/art content) ── */
 .project-card {
   border: 2px solid var(--dark);
